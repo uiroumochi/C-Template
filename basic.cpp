@@ -15,7 +15,16 @@ void print(const Args&... args) {
     size_t i = 0;((cout << args << (++i == sizeof...(Args) ? "" : " ")), ...); cout << '\n';
 }
 
-
+long long modpow(long long a, long long n, long long mod) {
+    a = (a % mod + mod) % mod;
+    if (n < 0)return modpow(modpow(a, mod - 2, mod), -n, mod);
+    long long res = 1;
+    while (n > 0) {
+        if (n & 1) res = (long long)((__int128)res * a % mod);
+        a = (long long)((__int128)a * a % mod);
+        n >>= 1;
+    }　return res;
+}
 
 int main(){
   
