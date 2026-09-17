@@ -6,7 +6,7 @@ template <typename Container>
 void print_vec(const Container &c) {
     bool first = true;
     for (const auto& elem : c) {
-        if (!first) cout << ' '; cout << elem; first = false;
+        if (!first) {cout << ' '; cout << elem;} first = false;
     }  cout << '\n';
 }
 
