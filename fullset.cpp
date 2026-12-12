@@ -1,4 +1,5 @@
 //https://github.com/uiroumochi/C-Template/blob/main/fullset.cpp
+//#define LOCAL // ← デバッグしたい時だけ有効にする（提出時は // で消す）
 #include <bits/stdc++.h>
 #include <atcoder/all>
 using namespace std;
