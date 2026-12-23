@@ -1,4 +1,4 @@
-//https://github.com/uiroumochi/C-Template/blob/main/school.cpp
+//https://github.com/uiroumochi/C-Template/blob/main/school
 //#define LOCAL // ← デバッグしたい時だけ有効にする（提出時は // で消す）
 #include <bits/stdc++.h>
 #include <atcoder/all>
